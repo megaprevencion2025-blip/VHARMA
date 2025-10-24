@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, Segoe UI, Roboto, Arial; background: #fff; color: #111827; }
+button { font-family: inherit; }
+input, textarea, button { outline: none; }
